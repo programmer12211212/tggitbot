@@ -7,5 +7,5 @@ router = Router()
 @router.message(CommandStart())
 async def start_handler(message: types.Message):
     await message.answer(
-        text=" Salom, botimizga xush kelibsiz!"
+        text=f"Salom, {message.from_user.first_name}! Botimizga xush kelibsiz!"
     )
